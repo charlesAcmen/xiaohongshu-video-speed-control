@@ -4,7 +4,7 @@
 // @version      1.0.0
 // @description  为小红书网页版视频播放器添加 0.1x、0.25x、2.5x、3x、5x、10x、16x 倍速选项
 // @author       charlesAcmen
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // @match        https://www.xiaohongshu.com/*
 // @match        https://xiaohongshu.com/*
 // @grant        none
